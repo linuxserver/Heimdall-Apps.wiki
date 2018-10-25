@@ -4,10 +4,22 @@ Once you have your zip, extract it to the app/SupportedApps/ folder of your dev 
 
 Type `php artisan register:app FolderName` so if you have just extracted the Emby folder to SupportedApps you would type `php artisan register:app Emby`. This will register the app locally so you can develop and test locally before publishing.
 
-An enhanced app has 3 main functions.
+There are 3 files you need to be concerned about
+* App.php
+* livestats.blade.php
+* config.blade.php
+
+## App.php
+This is the main class file.
 ### test()
 This is for testing
 
 ### livestats()
 
 ### appUrl()
+
+## livestats.blade.php
+This is the blade file that will display livestats on your tile, anything you want to display to the user goes here.  The variables are fed to this file from the `livestats()` function in `App.php`
+
+## config.blade.php
+This is where you gather all the required information off the user in order to interact with the API. This by default includes an override url, username, password and an active toggle, you can change these to be whatever you need.
