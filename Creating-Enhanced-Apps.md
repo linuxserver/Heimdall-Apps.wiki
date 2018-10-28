@@ -16,7 +16,7 @@ This is for testing
 
 ### livestats()
 
-### appUrl()
+### url()
 
 ## livestats.blade.php
 This is the blade file that will display livestats on your tile, anything you want to display to the user goes here.  The variables are fed to this file from the `livestats()` function in `App.php`
