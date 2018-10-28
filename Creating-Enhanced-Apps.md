@@ -5,11 +5,11 @@ Once you have your zip, extract it to the app/SupportedApps/ folder of your dev 
 Type `php artisan register:app FolderName` so if you have just extracted the Emby folder to SupportedApps you would type `php artisan register:app Emby`. This will register the app locally so you can develop and test locally before publishing.
 
 There are 3 files you need to be concerned about
-* App.php
+* [Appname].php
 * livestats.blade.php
 * config.blade.php
 
-## App.php
+## [Appname].php
 This is the main class file.
 ### test()
 This is for testing
