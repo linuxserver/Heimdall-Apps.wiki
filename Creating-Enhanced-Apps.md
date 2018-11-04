@@ -15,8 +15,10 @@ This is the main class file.
 This is for testing
 
 ### livestats()
+This is the data that needs to be sent to the livestats.blade.php view file.
 
 ### url()
+This function returns a normalised url that is used for api calls.
 
 ## livestats.blade.php
 This is the blade file that will display livestats on your tile, anything you want to display to the user goes here.  The variables are fed to this file from the `livestats()` function in `App.php`
