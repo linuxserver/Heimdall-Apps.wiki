@@ -8,3 +8,5 @@ Go to https://apps.heindall.site, depending if the app you are creating is a fou
 * Go to the root of the app and type `php artisan register:app Foldername`.
 
 If you are running the docker image, the SupportedApps folder is in the config folder and you will need to run `docker exec -it heimdall bash` then `cd /var/www/localhost/heimdall/` to run the command.
+
+If you are creating multiple apps instead of `php artisan register:app Foldername` you can run `php artisan register:app all`
