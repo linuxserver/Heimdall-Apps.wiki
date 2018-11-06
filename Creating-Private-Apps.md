@@ -1,6 +1,6 @@
 Some apps you may not want to share publicly, they are for your own private use, this is how you do that.
 
-Go to https://apps.heindall.site, depending if the app is a foundation or enhanced ap go to the relevant section and download the Zip for any application (More actions).
+Go to https://apps.heindall.site, depending if the app you are creating is a foundation or enhanced app, go to the relevant section and download the Zip for any application (More actions).
 
 * Extract the zip and rename the folder
 * Rename the appname.php to exactly match your folder name
