@@ -8,3 +8,7 @@ If you want to add an app to the database it's very easy, just follow these step
 3. Click on either the Foundation or Enhanced download button depending on what kind of app you are submitting.
 4. Extract the zip into your forked repository and push the changes back up.
 5. Create a PR back to the master list.
+
+Below is a link to a video showing you the easiest way to do this.
+
+[![Fulfilling an app request](https://i.imgur.com/d4x91Bj.gif)](https://youtu.be/tDHxSOWqOBQ)
