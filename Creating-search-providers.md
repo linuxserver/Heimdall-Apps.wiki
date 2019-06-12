@@ -12,7 +12,7 @@ class NZBHydra extends \App\SupportedApps implements \App\SearchInterface {
 }
 ```
 
-`public $type` isn't currently implemented so should be set to external
-The only current function is `getResults` which should redirect you to the url you need to hit.
-`$query` is the text entered in the search bar
-`$provider` brings back the details set in the app section, like the url.
+* `public $type` isn't currently implemented so should be set to external
+* The only current function is `getResults` which should redirect you to the url you need to hit.
+* `$query` is the text entered in the search bar
+* `$provider` brings back the details set in the app section, like the url.
