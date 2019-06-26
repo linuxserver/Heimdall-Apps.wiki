@@ -9,7 +9,8 @@ If you want to add an app to the database it's very easy, just follow these step
 4. Extract the zip into your forked repository and push the changes back up.
 5. Create a PR back to the master list.
 
-It may be worthwhile running png's through https://tinypng.com/ before PR-ing them to try and keep the file size down, this should be done when requesting the app, but isn't always.
+[Please read the image requirements page](https://github.com/linuxserver/Heimdall-Apps/wiki/Image-requirements)
+The image requirements should have been followed when the request was made, but if not please make sure they are followed before submitting the PR
 
 Below is a link to a video showing you the easiest way to do this.
 
