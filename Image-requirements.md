@@ -3,7 +3,7 @@
 * PNGs should be run through https://tinypng.com/ before uploading to keep file size down, if it doesn't look as good or doesn't reduce size much it may have already been optimised.
 
 ## Photoshop
-![](https://i.imgur.com/Bp2Eoxw.png)
+![](https://i.imgur.com/Bp2Eoxw.png) \
 Go to `Image / Trim`
 
 ![](https://i.imgur.com/uJFt7RP.png)
