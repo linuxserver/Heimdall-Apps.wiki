@@ -6,8 +6,8 @@
 ![](https://i.imgur.com/Bp2Eoxw.png) \
 Go to `Image / Trim`
 
-![](https://i.imgur.com/uJFt7RP.png)
+![](https://i.imgur.com/uJFt7RP.png) \
 Go to `Image / Image size` - If the image is bigger than 250px x 250px make the biggest dimension (which ever is bigger out of height or width) 250px (the other one will then be smaller than 250 if constrain proportions is on, which is what you want)
 
-![](https://i.imgur.com/GD4rits.png)
+![](https://i.imgur.com/GD4rits.png) \
 Go to `Image / Canvas size` - Make the smaller dimension 250px as well
